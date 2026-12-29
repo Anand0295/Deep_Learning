@@ -251,3 +251,9 @@ for epoch in range(max_epochs):
   For logits $[2.0, 1.0, 0.1]$ and true class $y = [1, 0, 0]$:
   $$p = [0.659, 0.242, 0.099], \qquad L = -\ln(0.659) = 0.417, \qquad \frac{\partial L}{\partial \text{logits}} = p - y = [-0.341, 0.242, 0.099]$$
 * **Proper Evaluation:** Always split into **Train / Validation / Test**; tune on validation and touch the test set only once at the end.
+
+---
+
+## Live App
+
+* [LiveApp](https://deeplearning-55zwn3ad2qxz7sbyq9cei8.streamlit.app/)

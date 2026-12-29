@@ -384,3 +384,10 @@ for epoch in range(1, 11):
 5. **Why activation functions?** Without them, stacked layers collapse into a single linear equation.
 6. **Weight vs. Bias:** Weights scale inputs; bias shifts the activation threshold independently of inputs.
 7. **Why can't a single perceptron solve XOR?** XOR is not linearly separable; no single straight line can separate its classes.
+
+---
+
+## Live Apps
+
+* **ANN (Customer Churn Prediction):** [LiveApp](https://deeplearning-55zwn3ad2qxz7sbyq9cei8.streamlit.app/)
+* **RNN (IMDB Sentiment Analysis):** [LiveApp](https://deeplearning-cut3acjmj4ddnx2w8srynf.streamlit.app/)
