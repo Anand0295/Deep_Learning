@@ -389,5 +389,5 @@ for epoch in range(1, 11):
 
 ## Live Apps
 
-* **ANN (Customer Churn Prediction):** [LiveApp](https://deeplearning-55zwn3ad2qxz7sbyq9cei8.streamlit.app/)
-* **RNN (IMDB Sentiment Analysis):** [LiveApp](https://deeplearning-cut3acjmj4ddnx2w8srynf.streamlit.app/)
+* **ANN (Customer Churn Prediction):** [LiveApp](https://deeplearning-ggbky5kykzdeoqrnxtxar9.streamlit.app/)
+* **RNN (IMDB Sentiment Analysis):** [LiveApp](https://deeplearning-u2mogmmvegtr5bnjsb6bso.streamlit.app/)

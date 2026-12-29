@@ -256,4 +256,4 @@ for epoch in range(max_epochs):
 
 ## Live App
 
-* [LiveApp](https://deeplearning-55zwn3ad2qxz7sbyq9cei8.streamlit.app/)
+* [LiveApp](https://deeplearning-ggbky5kykzdeoqrnxtxar9.streamlit.app/)
