@@ -1,0 +1,20 @@
+# Environments
+dlenv/
+venv/
+.venv/
+*.pyc
+__pycache__/
+
+# Secrets & OS
+.env
+.env.*
+.DS_Store
+
+# IDE & Caches
+.vscode/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# TensorBoard logs
+ANN/logs/
+logs/
