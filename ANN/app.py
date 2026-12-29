@@ -1,19 +1,22 @@
 import pickle
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 import tensorflow as tf
 
-# load the trained model, scaler, one-hot-encoding, label-encoder
-model = tf.keras.models.load_model("model.h5")
+BASE_DIR = Path(__file__).resolve().parent
 
-with open("onehot_encoder_geo.pkl", "rb") as file:
+# load the trained model, scaler, one-hot-encoding, label-encoder
+model = tf.keras.models.load_model(BASE_DIR / "model.h5")
+
+with open(BASE_DIR / "onehot_encoder_geo.pkl", "rb") as file:
     onehot_encoder_geo = pickle.load(file)
 
-with open("label_encoder_gender.pkl", "rb") as file:
+with open(BASE_DIR / "label_encoder_gender.pkl", "rb") as file:
     label_encoder_gender = pickle.load(file)
 
-with open("scaler.pkl", "rb") as file:
+with open(BASE_DIR / "scaler.pkl", "rb") as file:
     scaler = pickle.load(file)
 
 # Streamlit app

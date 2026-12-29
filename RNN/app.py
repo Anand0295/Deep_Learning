@@ -1,14 +1,18 @@
+from pathlib import Path
+
 import streamlit as st
 from tensorflow.keras.datasets import imdb  # type: ignore
 from tensorflow.keras.models import load_model  # type: ignore
 from tensorflow.keras.preprocessing import sequence  # type: ignore
+
+BASE_DIR = Path(__file__).resolve().parent
 
 word_index = imdb.get_word_index()
 
 reversed_words_index = {value: key for key, value in word_index.items()}
 
 # Load pre-trained model
-model = load_model("simple_rnn_imdb.h5")
+model = load_model(BASE_DIR / "simple_rnn_imdb.h5")
 
 
 # Function to preprocess user input text
@@ -17,10 +21,12 @@ def preprocess_text(text):
     Converts raw user text ( a movie review ) into a format that the RNN model can understand
     """
     words = text.lower().split()
-    encoded_review = [word_index.get(word, 2) + 3 for word in words]
-    # .get(word,2) checks whether the word exists in the dictionary.
-    # If the word exists, it returns its index.
-    # If the word doesn't exist, it returns 2.+3 adjusts the index to match the IMDB dataset's special-token convention.
+    encoded_review = [
+        (word_index[word] + 3)
+        if (word in word_index and word_index[word] + 3 < 10000)
+        else 2
+        for word in words
+    ]
     padded_review = sequence.pad_sequences([encoded_review], maxlen=500)
     return padded_review
 
